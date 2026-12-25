@@ -1,4 +1,4 @@
 ruamel.yaml>=0.18
 python-dotenv>=1.0
-requests>=2.31
+requests>=2.34.2
 markdown>=3.5
